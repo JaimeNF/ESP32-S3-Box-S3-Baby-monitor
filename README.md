@@ -3,7 +3,7 @@
 Este repositorio contiene todo el código y materiales asociados a este proyecto que implementa un sistema de detección de llanto de bebé sobre la  placa ESP32-S3-Box 3.
 
 ![Status](https://img.shields.io/badge/Status-Completed-success)
-![Platform](https://img.shields.io/badge/Platform-ESP32-S3-Box_3-00979D)
+![Platform](https://img.shields.io/badge/Platform-ESP32_S3_Box_3-00979D)
 ![Language](https://img.shields.io/badge/Languages-Python_%7C_C%2B%2B-blue)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
